@@ -3,7 +3,7 @@ import { increment, decrement, setCount } from "./counterSlice";
 
 export default function Counter() {
   const dispatch = useDispatch();
-  const count = useSelector((state) => state.counter.count);
+  const count = useSelector((state) => state.COUNTER.count);
   return (
     <>
       <h2>Count: {count}</h2>
